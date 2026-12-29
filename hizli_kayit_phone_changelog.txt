@@ -1,1 +1,1 @@
-Paylasim dialogu ve pano kopyalama kaldirildi, ses ve konum dogrudan birlikte paylasiliyor (Build 30).
+WhatsApp paylasiminda ses ve konum linki tek mesajda gitsin diye kayipsiz MP4 video karti donusturucu eklendi (Build 31).
