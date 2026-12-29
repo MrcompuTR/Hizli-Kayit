@@ -1,1 +1,1 @@
-Vosk model indirme sonrasi 'Model klasoru bulunamadi' kontrolu duzeltildi (Build 44).
+Vosk kucuk Turkce modelinin gercek duz klasor yapisi (final.mdl + ivector) algilaniyor (Build 45).
