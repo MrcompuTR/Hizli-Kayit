@@ -1,1 +1,1 @@
-Telefon uygulamasi ile senkron surum guncellemesi (Build 38).
+Guncelleme ekraninda tek yerde 'Indiriliyor... %XX' ve altinda ilerleme bari gosteriliyor (Build 39).
