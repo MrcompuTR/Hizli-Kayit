@@ -1,1 +1,1 @@
-Bluetooth senkronizasyon kilidi, zaman asimi, otomatik tekrar ve en yeni onceligi eklendi (Build 27).
+Coklu dosya Bluetooth aktariminda kanal gecikmesi ve 3 denemeli tekrar eklendi (Build 28).
