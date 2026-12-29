@@ -1,1 +1,1 @@
-Vosk parca ofset hatasi (acceptWaveForm) duzeltildi + % ilerleme eklendi; kart bos tiklamada onay sorma kaldirildi (Build 46).
+Cevrimdisi Turkce transkript Whisper.cpp (ggml-base.bin) motoruna gecirildi (Build 47).
