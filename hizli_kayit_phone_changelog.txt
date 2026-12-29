@@ -1,1 +1,1 @@
-Saat uygulamasi ile senkron surum guncellemesi (Build 10).
+Anlik guncelleme kontrolu icin GitHub Contents API (CDN gecikmesiz) eklendi (Build 11).

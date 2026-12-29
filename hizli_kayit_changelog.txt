@@ -1,1 +1,1 @@
-Kayit dinlerken ses yukseltme/alcaltma (- / % / +) kontrolu eklendi (Build 13).
+Anlik guncelleme kontrolu icin GitHub Contents API (CDN gecikmesiz) eklendi (Build 14).
