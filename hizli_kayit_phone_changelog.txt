@@ -1,1 +1,1 @@
-Geri tusu yonetimi (toplu secim/oynatmadan cikis + cikmak icin cift geri) eklendi (Build 13).
+Kayit ID takibi: silinen kayitlar otomatik geri cekilmiyor; Saatten Cek seciminde Sadece Yeni / Tumu soruluyor (Build 14).
