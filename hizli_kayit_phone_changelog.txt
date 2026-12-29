@@ -1,1 +1,1 @@
-Arka arkaya coklu bildirim tek bildirime dusuruldu, gereksiz toast bildirimleri kaldirildi (Build 17).
+Durum satirindaki teknik hata mesajlari temizlendi (Build 18).

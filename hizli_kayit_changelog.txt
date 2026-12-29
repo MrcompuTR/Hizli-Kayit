@@ -1,1 +1,1 @@
-Telefon uygulamasi ile senkron surum guncellemesi (Build 20).
+Teknik hata mesajlari yerine sade Turkce durum mesajlari gosteriliyor (Build 21).
