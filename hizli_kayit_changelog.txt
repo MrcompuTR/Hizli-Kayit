@@ -1,1 +1,1 @@
-Senkronizasyon hizlandirildi (.m4a oncelikli, gereksiz beklemeler azaltildi) (Build 29).
+Kayit ismi her zaman saat:dakika:saniye tarih formatina guncellendi (Build 30).

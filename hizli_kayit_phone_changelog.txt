@@ -1,1 +1,1 @@
-Silinen kayitlarda kanal sert kapanmasi ve cift senkronizasyon istegi duzeltildi (Build 26).
+Kayit ismi her zaman saat:dakika:saniye tarih formatina guncellendi (Build 27).
