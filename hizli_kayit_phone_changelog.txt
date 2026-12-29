@@ -1,1 +1,1 @@
-Tum onay pencereleri uygulamanin koyu temasiyla uyumlu modern kart tasarimina gecirildi (Build 34).
+Ust butonlar ve kontrol alani daha duzenli ve mantikli siraya alindi (Build 35).
