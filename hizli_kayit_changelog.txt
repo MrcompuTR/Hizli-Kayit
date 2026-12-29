@@ -1,1 +1,1 @@
-Guncelleme sunucusu yeni Hizli-Kayit reposuna tasindi (Build 10).
+Telefon uygulamasi ile senkron surum guncellemesi (Build 11).
