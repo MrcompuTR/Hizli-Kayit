@@ -1,1 +1,1 @@
-Kayit paylasilirken konum Google Haritalar linki olarak da gonderiliyor (Build 28).
+WhatsApp icin Ses + Konum (pano kopyalamali) ve Sadece Konum paylasim secenekleri eklendi (Build 29).
