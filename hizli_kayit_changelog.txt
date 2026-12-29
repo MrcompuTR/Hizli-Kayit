@@ -1,1 +1,1 @@
-Aktif kayit devam ederken tekli ve toplu silmeden korunuyor (Build 12).
+Kayit dinlerken ses yukseltme/alcaltma (- / % / +) kontrolu eklendi (Build 13).
