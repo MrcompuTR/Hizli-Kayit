@@ -1,1 +1,1 @@
-Whisper islem parcacigi sayisi 4 -> 7/8 cekirdege cikarildi (Build 49).
+Secimli Whisper modeli eklendi: Hizli (small-q5_1) ve Kaliteli (large-v3-turbo-q5_0) (Build 50).
