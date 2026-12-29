@@ -1,1 +1,1 @@
-Secimli Whisper modeli eklendi: Hizli (small-q5_1) ve Kaliteli (large-v3-turbo-q5_0) (Build 50).
+Ceviri ve model indirme ekranina yatay ilerleme bari ve yuzde gostergesi eklendi (Build 51).
