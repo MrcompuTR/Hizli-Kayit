@@ -1,1 +1,1 @@
-Anlik guncelleme kontrolu icin GitHub Contents API (CDN gecikmesiz) eklendi (Build 14).
+Kayit durduruldugunda sayac 00:00 olarak sifirlaniyor (Build 15).

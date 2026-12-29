@@ -1,1 +1,1 @@
-Anlik guncelleme kontrolu icin GitHub Contents API (CDN gecikmesiz) eklendi (Build 11).
+Saat uygulamasi ile senkron surum guncellemesi (Build 12).
