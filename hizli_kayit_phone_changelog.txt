@@ -1,1 +1,1 @@
-Kayit ID takibi: silinen kayitlar otomatik geri cekilmiyor; Saatten Cek seciminde Sadece Yeni / Tumu soruluyor (Build 14).
+APK indirme islemi de GitHub Contents API uzerinden CDN onbelleksiz yapiliyor (Build 15).

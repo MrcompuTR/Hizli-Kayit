@@ -1,1 +1,1 @@
-Telefon uygulamasi ile senkron surum guncellemesi (Build 17).
+APK indirme islemi de GitHub Contents API uzerinden CDN onbelleksiz yapiliyor (Build 18).
