@@ -1,1 +1,1 @@
-Arka planda kayit devam etme ozelligi (Foreground Service + kalici bildirim) eklendi (Build 23).
+Ilk acilista kayit butonu ve sayacin takilma sorunu duzeltildi (Build 24).
