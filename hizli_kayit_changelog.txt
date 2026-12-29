@@ -1,1 +1,1 @@
-Telefon uygulamasi ile senkron surum guncellemesi (Build 22).
+Arka planda kayit devam etme ozelligi (Foreground Service + kalici bildirim) eklendi (Build 23).

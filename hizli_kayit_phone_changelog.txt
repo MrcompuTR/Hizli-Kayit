@@ -1,1 +1,1 @@
-Asagi cekerek senkronizasyon (Pull-to-Refresh) eklendi (Build 19).
+Saat uygulamasi ile senkron surum guncellemesi (Build 20).
