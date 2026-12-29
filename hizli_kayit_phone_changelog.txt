@@ -1,1 +1,1 @@
-Islem Bekleyenler / Yapilanlar sekmeleri eklendi (karta dokunarak tasima) (Build 32).
+Dinle yanina Bitti/Geri butonu ve Islem Yapildi mi onay penceresi eklendi (Build 33).
