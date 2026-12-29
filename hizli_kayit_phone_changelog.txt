@@ -1,1 +1,1 @@
-Cevrimdisi Turkce sesi metne cevirme (Vosk) eklendi; ileri/geri sarma 3 sn yapildi (Build 41).
+Vosk model indirme onayi (~35 MB), 64KB tampon, Range resume ve MB/yuzde ilerleme eklendi (Build 42).
