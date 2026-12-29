@@ -1,1 +1,1 @@
-Baslik/not ekleme, SeekBar +-10sn oynatma cubugu, Geocoder adres cozumu, arama/tarih filtreleri ve toplu disa aktarma eklendi (Build 38).
+Tumu/Bugun/Bu Hafta ve +-10s butonlarinin kirpilma sorunu duzeltildi (Build 39).
