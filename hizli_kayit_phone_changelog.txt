@@ -1,1 +1,1 @@
-Kayit ismi her zaman saat:dakika:saniye tarih formatina guncellendi (Build 27).
+Kayit paylasilirken konum Google Haritalar linki olarak da gonderiliyor (Build 28).

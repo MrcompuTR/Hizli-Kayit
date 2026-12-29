@@ -1,1 +1,1 @@
-Kayit ismi her zaman saat:dakika:saniye tarih formatina guncellendi (Build 30).
+Telefon uygulamasi ile senkron surum guncellemesi (Build 31).
