@@ -1,1 +1,1 @@
-WhatsApp icin Ses + Konum (pano kopyalamali) ve Sadece Konum paylasim secenekleri eklendi (Build 29).
+Paylasim dialogu ve pano kopyalama kaldirildi, ses ve konum dogrudan birlikte paylasiliyor (Build 30).
