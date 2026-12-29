@@ -1,1 +1,1 @@
-Telefon uygulamasi ile senkron surum guncellemesi (Build 11).
+Aktif kayit devam ederken tekli ve toplu silmeden korunuyor (Build 12).
