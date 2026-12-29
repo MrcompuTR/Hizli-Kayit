@@ -1,1 +1,1 @@
-Kayit ismi 13:28 26.12.2026 formatina guncellendi (Build 16).
+Arka arkaya coklu bildirim tek bildirime dusuruldu, gereksiz toast bildirimleri kaldirildi (Build 17).
