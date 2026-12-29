@@ -1,1 +1,1 @@
-Telefondan dogrudan ses ve konum kaydi ozelligi eklendi (Build 23).
+Saat uygulamasi ile senkron surum guncellemesi (Build 24).

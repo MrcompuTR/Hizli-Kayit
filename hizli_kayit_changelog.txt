@@ -1,1 +1,1 @@
-Telefon uygulamasi ile senkron surum guncellemesi (Build 26).
+Bluetooth senkronizasyon kilidi, zaman asimi, otomatik tekrar ve en yeni onceligi eklendi (Build 27).
