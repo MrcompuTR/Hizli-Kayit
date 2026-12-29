@@ -1,1 +1,1 @@
-Whisper Large v3 Turbo (q5_0, ~547 MB) en yuksek Turkce dogruluklu modele gecildi (Build 48).
+Whisper islem parcacigi sayisi 4 -> 7/8 cekirdege cikarildi (Build 49).
