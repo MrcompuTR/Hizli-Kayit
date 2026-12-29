@@ -1,1 +1,1 @@
-Guncelleme ve indirme ekranlari modern koyu kart tasarimina gecirildi (Build 37).
+Baslik/not ekleme, SeekBar +-10sn oynatma cubugu, Geocoder adres cozumu, arama/tarih filtreleri ve toplu disa aktarma eklendi (Build 38).
