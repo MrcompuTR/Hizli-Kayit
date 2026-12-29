@@ -1,1 +1,1 @@
-Cevrimdisi Turkce transkript Whisper.cpp (ggml-base.bin) motoruna gecirildi (Build 47).
+Whisper Large v3 Turbo (q5_0, ~547 MB) en yuksek Turkce dogruluklu modele gecildi (Build 48).
