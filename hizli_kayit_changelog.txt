@@ -1,1 +1,1 @@
-Ilk acilista kayit butonu ve sayacin takilma sorunu duzeltildi (Build 24).
+Guncelleme indirilirken yuzdelik oran gosterimi eklendi (Build 25).
