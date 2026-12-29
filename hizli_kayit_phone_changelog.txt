@@ -1,1 +1,1 @@
-Ust butonlar ve kontrol alani daha duzenli ve mantikli siraya alindi (Build 35).
+Guncelle ve Veri Cek butonlari sag ustte esit genislikte alt alta alindi; orta alanda sadece kayit butonu kaldi (Build 36).
