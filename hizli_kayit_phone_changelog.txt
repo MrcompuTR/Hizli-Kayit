@@ -1,1 +1,1 @@
-Indirilen Vosk model klasorunun otomatik algilanmasi (tekrar indirme sorunu) duzeltildi (Build 43).
+Vosk model indirme sonrasi 'Model klasoru bulunamadi' kontrolu duzeltildi (Build 44).
