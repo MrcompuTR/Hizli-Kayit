@@ -1,1 +1,1 @@
-Guncelleme ekraninda tek yerde 'Indiriliyor... %XX' ve altinda ilerleme bari gosteriliyor (Build 39).
+Guncelleme indirme icin GitHub API hatasinda raw.githubusercontent.com fallback eklendi (Build 40).

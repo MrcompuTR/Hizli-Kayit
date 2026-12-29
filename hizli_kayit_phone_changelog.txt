@@ -1,1 +1,1 @@
-Tumu/Bugun/Bu Hafta ve +-10s butonlarinin kirpilma sorunu duzeltildi (Build 39).
+HTTP hata duzeltmesi (raw fallback) ve yerel hatirlatici (30 dk / 1 saat) eklendi (Build 40).
