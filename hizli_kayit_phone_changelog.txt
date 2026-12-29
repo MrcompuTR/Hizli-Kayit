@@ -1,1 +1,1 @@
-Vosk model indirme onayi (~35 MB), 64KB tampon, Range resume ve MB/yuzde ilerleme eklendi (Build 42).
+Indirilen Vosk model klasorunun otomatik algilanmasi (tekrar indirme sorunu) duzeltildi (Build 43).
