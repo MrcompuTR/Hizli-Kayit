@@ -1,1 +1,1 @@
-Dinle yanina Bitti/Geri butonu ve Islem Yapildi mi onay penceresi eklendi (Build 33).
+Tum onay pencereleri uygulamanin koyu temasiyla uyumlu modern kart tasarimina gecirildi (Build 34).
