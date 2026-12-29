@@ -1,1 +1,1 @@
-Guncelleme indirilirken yuzdelik oran gosterimi eklendi (Build 25).
+Telefon uygulamasi ile senkron surum guncellemesi (Build 26).
