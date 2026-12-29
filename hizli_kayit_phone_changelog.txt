@@ -1,1 +1,1 @@
-Durum satirindaki teknik hata mesajlari temizlendi (Build 18).
+Asagi cekerek senkronizasyon (Pull-to-Refresh) eklendi (Build 19).
