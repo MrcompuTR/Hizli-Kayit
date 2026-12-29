@@ -1,1 +1,1 @@
-Vosk kucuk Turkce modelinin gercek duz klasor yapisi (final.mdl + ivector) algilaniyor (Build 45).
+Vosk parca ofset hatasi (acceptWaveForm) duzeltildi + % ilerleme eklendi; kart bos tiklamada onay sorma kaldirildi (Build 46).
