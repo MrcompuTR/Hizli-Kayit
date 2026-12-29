@@ -1,1 +1,1 @@
-WhatsApp paylasiminda ses ve konum linki tek mesajda gitsin diye kayipsiz MP4 video karti donusturucu eklendi (Build 31).
+Islem Bekleyenler / Yapilanlar sekmeleri eklendi (karta dokunarak tasima) (Build 32).
