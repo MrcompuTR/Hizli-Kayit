@@ -1,1 +1,1 @@
-Kayit durduruldugunda sayac 00:00 olarak sifirlaniyor (Build 15).
+Telefon uygulamasi ile senkron surum guncellemesi (Build 16).

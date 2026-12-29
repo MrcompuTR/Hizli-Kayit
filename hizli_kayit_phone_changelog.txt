@@ -1,1 +1,1 @@
-Saat uygulamasi ile senkron surum guncellemesi (Build 12).
+Geri tusu yonetimi (toplu secim/oynatmadan cikis + cikmak icin cift geri) eklendi (Build 13).
