@@ -1,1 +1,1 @@
-Coklu dosya Bluetooth aktariminda kanal gecikmesi ve 3 denemeli tekrar eklendi (Build 28).
+Senkronizasyon hizlandirildi (.m4a oncelikli, gereksiz beklemeler azaltildi) (Build 29).

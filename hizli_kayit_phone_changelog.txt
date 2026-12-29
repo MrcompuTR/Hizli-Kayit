@@ -1,1 +1,1 @@
-Saat uygulamasi ile senkron surum guncellemesi (Build 25).
+Silinen kayitlarda kanal sert kapanmasi ve cift senkronizasyon istegi duzeltildi (Build 26).
