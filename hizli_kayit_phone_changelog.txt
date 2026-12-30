@@ -1,1 +1,1 @@
-Harita acma onayi + tiklama alani daraltildi; Filtrele ikonu duzeltildi (Build 57).
+Hatirlaticiya ozel tarih ve saat secme (DatePicker + TimePicker) eklendi (Build 58).
