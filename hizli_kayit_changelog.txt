@@ -1,1 +1,1 @@
-Guncelleme indirme icin GitHub API hatasinda raw.githubusercontent.com fallback eklendi (Build 40).
+Arka plan kaydinda 2 dk'da bir cift titresim + bildirim suresi, %10 pil korumasi ve hizli acilis eklendi (Build 41).
