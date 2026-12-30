@@ -1,1 +1,1 @@
-Hatirlatici tek ekranda modern Gun/Saat/Dakika secici + 1 saat sonra / Yarin 09:00 olarak yenilendi (Build 59).
+Sol ust baglanti durumu sadelestirildi: sadece cihaz adi ve baglanti durumu gosteriliyor (Build 60).
