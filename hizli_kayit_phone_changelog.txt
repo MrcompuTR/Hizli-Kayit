@@ -1,1 +1,1 @@
-Transkript bir kez gorunur ve Metni Goster/Gizle ile acilip kapanir; Yapilanlar kayitlarina islem zamani eklendi (Build 53).
+Metni gizle ikonu '▲ Gizle' olarak duzenlendi (Build 54).
