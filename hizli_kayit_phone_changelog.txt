@@ -1,1 +1,1 @@
-Tek filtre butonu (Tumu/Bugun/Bu Hafta), tek seferlik senkronizasyon bildirimi ve baska modelle yeniden cevirme eklendi (Build 55).
+Toplu Sec butonu kaldirildi (uzun basma devam ediyor), filtre butonu 'Filtrele' yapildi ve kayit kilitleme eklendi (Build 56).
