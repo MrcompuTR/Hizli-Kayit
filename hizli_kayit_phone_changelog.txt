@@ -1,1 +1,1 @@
-Ceviri ve model indirme ekranina yatay ilerleme bari ve yuzde gostergesi eklendi (Build 51).
+Konuma tiklandiginda yon tarifi yerine pinli konum gosteriliyor (Build 52).
