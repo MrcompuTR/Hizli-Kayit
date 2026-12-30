@@ -1,1 +1,1 @@
-Metni gizle ikonu '▲ Gizle' olarak duzenlendi (Build 54).
+Tek filtre butonu (Tumu/Bugun/Bu Hafta), tek seferlik senkronizasyon bildirimi ve baska modelle yeniden cevirme eklendi (Build 55).
