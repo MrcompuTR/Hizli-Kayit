@@ -1,1 +1,1 @@
-Toplu Sec butonu kaldirildi (uzun basma devam ediyor), filtre butonu 'Filtrele' yapildi ve kayit kilitleme eklendi (Build 56).
+Harita acma onayi + tiklama alani daraltildi; Filtrele ikonu duzeltildi (Build 57).
