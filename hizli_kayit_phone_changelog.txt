@@ -1,1 +1,1 @@
-Konuma tiklandiginda yon tarifi yerine pinli konum gosteriliyor (Build 52).
+Transkript bir kez gorunur ve Metni Goster/Gizle ile acilip kapanir; Yapilanlar kayitlarina islem zamani eklendi (Build 53).
