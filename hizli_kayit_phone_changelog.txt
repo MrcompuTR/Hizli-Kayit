@@ -1,1 +1,1 @@
-Sol ust baglanti durumu sadelestirildi: sadece cihaz adi ve baglanti durumu gosteriliyor (Build 60).
+Kayitlar dosya adindaki gercek tarihe gore sabit siralaniyor; Filtrele menusune siralama secenekleri (Tarih / Boyut) eklendi (Build 61).
